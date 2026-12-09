@@ -10,43 +10,14 @@
   - `score.group3` — задания 9–10 (по умолчанию 3)
 - Все public-методы покрыты unit-тестами
 
-## Как положить в репозиторий
-
-Скопируй папку `work020` в:
-
-```
-src/homework/work020/
-```
-
-Структура должна получиться такой:
-
-```
-src/homework/work020/
-├── AppConfig.java
-├── AnswerParser.java
-├── ScoreConfig.java
-├── ResultsProcessor.java
-├── Main.java
-├── application.properties
-├── keys.txt
-├── student.txt
-└── test/
-    ├── AnswerParserTest.java
-    ├── ResultsProcessorTest.java
-    ├── ResultsProcessorSpringTest.java
-    └── ScoreConfigTest.java
-```
 
 ## Запуск
 
 Из корня проекта:
 
 ```bash
-mvn compile exec:java -Dexec.mainClass="work020.Main" \
-  -Dexec.args="src/homework/work020/keys.txt src/homework/work020/student.txt"
+mvn compile exec:java "-Dexec.mainClass=work020.Main" "-Dexec.args=src/homework/work020/keys.txt src/homework/work020/student.txt"
 ```
-
-Или через IDE — запусти `work020.Main` с аргументами путей к файлам.
 
 ## Пример расчёта
 
